@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Registration</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="card">
+    <h1>Register</h1>
+    {% if error %}
+      <p class="error">{{ error }}</p>
+    {% endif %}
+    <form action="{{ url_for('form.submit') }}" method="post">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" value="{{ name }}" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" value="{{ email }}" required>
+
+      <button type="submit">Submit</button>
+    </form>
+  </main>
+</body>
+</html>

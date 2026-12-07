@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "name": "Ava Patel",
+    "role": "admin"
+  },
+  {
+    "id": 2,
+    "name": "Liam Chen",
+    "role": "editor"
+  },
+  {
+    "id": 3,
+    "name": "Noah Brooks",
+    "role": "viewer"
+  }
+]
